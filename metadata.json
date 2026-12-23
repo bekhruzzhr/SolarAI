@@ -1,0 +1,6 @@
+{
+  "name": "SolarAI — RGB Solar Panel Diagnostics",
+  "description": "Interactive ResNet18 RGB solar panel fault triage demo and model evaluation viewer for USEF student presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

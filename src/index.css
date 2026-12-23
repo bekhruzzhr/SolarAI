@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --canvas: #070a0f;
+  --surface: #0d121a;
+  --surface-elevated: #121925;
+  --border-hairline: #1f2a3a;
+  --border-strong: #2f3f57;
+  --text-primary: #e6edf7;
+  --text-secondary: #9fb0c6;
+  --text-muted: #70829a;
+  --accent-cyan: #22d3ee;
+  --status-clean: #10b981;
+  --status-soiling: #38bdf8;
+  --status-amber: #f59e0b;
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Precision range slider styling */
+input[type="range"].solar-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: #1a2433;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].solar-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #f59e0b;
+  border: 2px solid #070a0f;
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.55);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+input[type="range"].solar-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  background: #fbbf24;
+}
+
+input[type="range"].solar-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #f59e0b;
+  border: 2px solid #070a0f;
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.55);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+input[type="range"].solar-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+}
+
+input[type="range"].solar-slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
