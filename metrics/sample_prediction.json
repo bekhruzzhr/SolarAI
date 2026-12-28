@@ -1,1 +1,11 @@
-
+{
+  "classes": ["Clean", "Soiling", "Physical_Defect"],
+  "probabilities": {
+    "Clean": 0.14,
+    "Soiling": 0.58,
+    "Physical_Defect": 0.28
+  },
+  "defect_threshold": 0.25,
+  "recommended_action": "HUMAN_REVIEW",
+  "notes": "P(Physical_Defect) >= 0.25; test subset for defects is small (n=10), so do not treat as final autonomous verdict."
+}
